@@ -1,21 +1,75 @@
+/* Rectangle address card */
+.address-card {
+  background: var(--background);
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  align-items: center;
+  border: 1px solid var(--accent);
+  min-height: 110px;
+  transition: box-shadow 0.2s;
+}
+.address-card:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.28);
+}
+
+.address-card-dot {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+  background: var(--accent);
+}
+
+.address-card-name {
+  font-weight: bold;
+  font-size: 1.125rem;
+  color: var(--accent);
+}
+
+.address-card-address {
+  color: var(--foreground);
+  word-break: break-all;
+  font-size: 0.95rem;
+}
+
+.address-card-delete {
+  padding: 0.5rem 1rem;
+  background: white;
+  color: black;
+  border-radius: 9999px;
+  border: 1px solid var(--accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(112,128,144,0.10);
+  transition: background 0.2s, color 0.2s;
+}
+.address-card-delete:hover {
+  background: var(--foreground);
+  color: white;
+}
+
+.no-addresses {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 1.5rem;
+}
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #000000;
+  --foreground: #ffffff;
+  --accent: Steel #708090;
+  --text: white;
+  --navbar: #000000;
+  --sidebar: #000000;
 }
 
 body {
   background: var(--background);
-  background-color:#ece9dd ;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -24,28 +78,46 @@ body {
 
 .slider-arrow {
   font-size: 2.5rem;
-  color: #fff;
+  color: var(--accent);
   opacity: 0.7;
   transition: opacity 0.2s;
 }
 .slider-arrow:hover {
   opacity: 1;
+  color: var(--foreground);
 }
 
 .get-started-btn {
   border-radius: 9999px;
-  background: #a7a79b;
-  color: #383838;
+  background: var(--text);
+  color: var(--background);
   padding: 1rem 4rem;
   font-size: 1.25rem;
   font-weight: 600;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
-  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(112,128,144,0.10);
+  transition: background 0.2s, color 0.2s;
 }
 .get-started-btn:hover {
-  background: #c6e000;
+  background: var(--foreground);
+  color: var(--accent);
 }
 
-h1 {
+.address-book-btn {
+  border-radius: 9999px;
+  background: var(--accent);
+  color: var(--background);
+  padding: 1rem 4rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(112,128,144,0.10);
+  transition: background 0.2s, color 0.2s;
+}
+.address-book-btn:hover {
+  background: var(--foreground);
+  color: var(--accent);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--accent);
   font-family: 'Montserrat', sans-serif;
 }

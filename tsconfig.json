@@ -22,6 +22,6 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "components/registerForm.jsx"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "components/registerForm.jsx", "components/addressForm.jsx", "components/Sidebar.jsx", "components/SidebarWrapper.jsx", "src/app/create-safe/P1/page.tsx"],
   "exclude": ["node_modules"]
 }
