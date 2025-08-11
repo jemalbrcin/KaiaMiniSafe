@@ -22,6 +22,6 @@
       "@/*": ["./src/*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "components/registerForm.jsx"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "components/registerForm.jsx", "components/addressForm.jsx", "components/Sidebar.jsx", "components/SidebarWrapper.jsx", "src/app/create-safe/P1/page.tsx", "src/app/api/transactions/route.js", "src/app/api/Multisig/transactions/[id]/reject/route.js", "components/transactions/TransactionList.jsx", "components/transactions/TransactionForm.jsx"],
   "exclude": ["node_modules"]
 }
